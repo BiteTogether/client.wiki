@@ -106,7 +106,21 @@ They allow users to **log in, discover and share food experiences with friends, 
 
 ## 5. User Flows
 
-### User Flow 1 – Feed Interaction (Feed Module)
+### User Flow 1 – Authentication & User Management (User Module)
+
+1. User opens the BiteTogether app and lands on the **Welcome** screen.  
+2. User selects Sign Up (for new users) or Login (for existing users).  
+3. New users are prompted to set up their profile.  
+4. Existing users can manage their profile by updating or deleting from the Profile tab.
+5. Users can build their social network:
+- Send Friend Request: Search for users by name, email, or phone number, then send a friend request.
+- Accept Friend Request: View pending requests in the Friends tab and accept or decline.
+- View Friend List: Access the Friends tab to see a list of current friends.
+- View Friend’s Profile: Click on a friend’s name or picture to view their profile, including their food preferences and recent posts.
+
+**Goal:** Create an engaging and trusted social space where users share food experiences within their friend circle.
+
+### User Flow 2 – Feed Interaction (Feed Module)
 
 1. User logs in and lands on the **Feed** screen.  
 2. Feed displays food posts shared by friends (photos, captions, tagged restaurants).  
@@ -117,7 +131,7 @@ They allow users to **log in, discover and share food experiences with friends, 
 
 ---
 
-### User Flow 2 – Chat & Group Planning (Chat Module)
+### User Flow 3 – Chat & Group Planning (Chat Module)
 
 1. User opens the **Messages** tab to view one-on-one and group chats.  
 2. From a chat, the user can send text.  

@@ -22,7 +22,7 @@ Unlike traditional review platforms, BiteTogether focuses on a *social-circle-fi
 | Product | Key Features | Limitations | Insights for **BiteTogether** |
 |----------|---------------|-------------|--------------------------------|
 | **Instagram** | Visual sharing, reels, stories, DMs | Not food-focused, lacks restaurant discovery | Combine visual appeal and friend-based interactions for a trustworthy food social feed |
-| **Foody** | Reviews, ratings, restaurant search, delivery | Overcrowded public reviews, low personalization | Focus on **friend circle recommendations** and AI-based personalization |
+| **Grab** | Food delivery, restaurant search, promotions, user ratings | Transaction-focused, lacks social engagement or friend connections | Add **social and community layers** to make food discovery more engaging and trust-based |
 | **Locket** | Real-time photo sharing with close friends | Limited functionality, personal-use only | Apply the “close friends feed” model to create intimate, authentic food-sharing experiences |
 | **Tinder** | Swipe-based matching, mutual interest | Not food-related, focuses on dating | Reuse **swipe mechanics** for restaurant discovery and taste-based matching between users |
 | **Google Maps** | Rich restaurant data, maps, public reviews | No social or community layer | Leverage map data while adding social connections and AI-driven curation |
@@ -33,14 +33,14 @@ Unlike traditional review platforms, BiteTogether focuses on a *social-circle-fi
 
 Current platforms fail to merge **authentic social connection** with **personalized food discovery**:
 
-- **Instagram / Foody**: High volume of content but **low trust and personalization**.  
-- **Locket**: Encourages intimacy but **lacks functional depth**.  
+- **Instagram / Grab**: Highly functional but **lack social trust and personalization**.  
+- **Locket**: Encourages intimacy but **lacks broader functionality**.  
 - **Tinder**: Great engagement through swipe UX, yet **limited to dating context**.  
 
 **BiteTogether** combines the best aspects of these apps to create a **social dining ecosystem**, focusing on:
 - **Friend-based food discovery** rather than public reviews.  
 - **AI-driven recommendations and swipe UX** for quick, fun, and tailored exploration.  
-- **Social dining experiences** — connecting people to eat together, not just review restaurants.  
+- **Social dining experiences** — connecting people to eat together, not just review or order food.  
 
 **Opportunity Highlight:**  
 BiteTogether bridges the gap between **social networking** and **food discovery**, turning “where to eat” into a shared, engaging experience among friends and like-minded food lovers.

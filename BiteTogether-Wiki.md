@@ -19,17 +19,31 @@ Unlike traditional review platforms, BiteTogether focuses on a *social-circle-fi
 
 ### Similar Products and Insights
 
-| Product | Key Features | Limitations | Insights for BiteTogether |
-|----------|---------------|-------------|----------------------------|
-| **Foody** | Reviews, ratings, restaurant search, delivery options | Overcrowded content, unreliable public reviews | Focus on trusted recommendations within friend circles |
-| **Lozi (LoShip)** | Food reviews, delivery, user photos | Lacks strong social interaction | Add friend-based feeds and in-app interaction |
-| **Zomato** | Restaurant database, menus, public ratings | Too generic, not personalized | Use AI to match users by taste and behavior |
-| **Yelp** | User-generated reviews, photos, maps | Review fatigue, unverified reviewers | Prioritize social proof over crowd reviews |
-| **DishDate / Eatr (Foodie Dating Apps)** | Swipe-style food discovery, social matching | Niche audiences, limited local presence | Integrate swipe UX with community and friend dynamics |
+| Product | Key Features | Limitations | Insights for **BiteTogether** |
+|----------|---------------|-------------|--------------------------------|
+| **Instagram** | Visual sharing, reels, stories, DMs | Not food-focused, lacks restaurant discovery | Combine visual appeal and friend-based interactions for a trustworthy food social feed |
+| **Foody** | Reviews, ratings, restaurant search, delivery | Overcrowded public reviews, low personalization | Focus on **friend circle recommendations** and AI-based personalization |
+| **Locket** | Real-time photo sharing with close friends | Limited functionality, personal-use only | Apply the “close friends feed” model to create intimate, authentic food-sharing experiences |
+| **Tinder** | Swipe-based matching, mutual interest | Not food-related, focuses on dating | Reuse **swipe mechanics** for restaurant discovery and taste-based matching between users |
+| **Google Maps** | Rich restaurant data, maps, public reviews | No social or community layer | Leverage map data while adding social connections and AI-driven curation |
+
+---
 
 ### Market Opportunity
-Current food discovery platforms are impersonal, overloaded with public reviews, and lack personalization.  
-BiteTogether fills this gap by combining **social networking** and **AI-driven food recommendations** to create authentic, trust-based restaurant discovery and social dining experiences.
+
+Current platforms fail to merge **authentic social connection** with **personalized food discovery**:
+
+- **Instagram / Foody**: High volume of content but **low trust and personalization**.  
+- **Locket**: Encourages intimacy but **lacks functional depth**.  
+- **Tinder**: Great engagement through swipe UX, yet **limited to dating context**.  
+
+**BiteTogether** combines the best aspects of these apps to create a **social dining ecosystem**, focusing on:
+- **Friend-based food discovery** rather than public reviews.  
+- **AI-driven recommendations and swipe UX** for quick, fun, and tailored exploration.  
+- **Social dining experiences** — connecting people to eat together, not just review restaurants.  
+
+**Opportunity Highlight:**  
+BiteTogether bridges the gap between **social networking** and **food discovery**, turning “where to eat” into a shared, engaging experience among friends and like-minded food lovers.
 
 ---
 

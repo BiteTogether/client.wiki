@@ -63,35 +63,44 @@ It merges social interaction, AI-based personalization, and gamified group decis
 
 ## 4. MVP Features
 
+### Feature Prioritization (Impact–Effort Matrix)
+
 | Feature | Description | Impact | Effort | Priority |
 |----------|--------------|---------|----------|-----------|
-| **Authentication & User Management** | Profile setup | High | Medium | High |
-| **Feed Module** | Social feed of food experiences shared by friends | High | High | High |
-| **Messaging Module** | Chat 1-1 or in groups, plan meals together | High | High | High |
+| **Authentication & User Management** | Enable sign-up, login, and personal profiles with food preferences | High | Medium | High |
+| **Feed Module** | Social feed for sharing food posts, reviews, and photos among friends | High | High | High |
+| **Messaging Module** | 1–1 and group chat for planning meals and sharing restaurant ideas | High | High | High |
 
 ---
 
-### Impact–Effort Matrix Summary
+### Explanation: Why These Features Are Chosen for MVP
 
-#### **High Impact / Low–Medium Effort → MVP Core**
-- **Authentication & User Management:** Essential for access control, user identity, and personalized experience. Without it, no data or social features can function.  
+#### **1. Authentication & User Management → MVP Core**
+- Fundamental for identifying users, storing preferences, and personalizing the experience.  
+- Required to enable all other modules that rely on user data and social connections.  
+- **High impact**, as it’s the foundation of all user interactions, with **medium effort** to implement.
 
-#### **High Impact / High Effort → MVP Extended**
-- **Feed Module:** Defines the social layer. Drives engagement through friend-based content and trust-driven discovery. Complex to implement due to dynamic feeds and media handling.  
-- **Messaging:** Critical for coordination and community building. Enables social interaction and lays the foundation for group features like Swipe Battle.
+#### **2. Feed Module → Core Social Experience**
+- Represents BiteTogether’s **key differentiator** — a social food discovery feed focused on friends, not public reviews.  
+- Drives user engagement, retention, and authenticity by letting people share real dining moments.  
+- **High impact**, but **high effort** due to real-time content and media handling.
+
+#### **3. Messaging Module → Social Coordination**
+- Enables communication and group coordination — the heart of BiteTogether’s “eat together” vision.  
+- Forms the base for future features like **Swipe Battle** or **group dining events**.  
+- **High impact**, **high effort**, but essential for realizing the platform’s social dynamics.
 
 ---
 
-### MVP Scope
+### MVP Scope (Release 1)
 
-**Release 1 Includes:**  
+**Included Features:**
 - Authentication & User Management  
 - Feed Module  
-- Messaging Module
+- Messaging Module  
 
-These two features collectively form the minimum viable experience:  
-They allow users to **log in, discover food social media, engage socially, communicate, and decide where to eat together** — fully representing BiteTogether’s core value proposition.
-
+These features together establish the **minimum viable experience** for BiteTogether:  
+They allow users to **log in, discover and share food experiences with friends, and communicate to plan meals together** — fully expressing the platform’s **core value: social dining powered by trust and connection.**
 
 ---
 

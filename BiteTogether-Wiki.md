@@ -113,7 +113,7 @@ They allow users to **log in, discover and share food experiences with friends, 
 3. New users are prompted to set up their profile.  
 4. Existing users can manage their profile by updating or deleting from the Profile tab.
 5. Users can build their social network:
-- Send Friend Request: Search for users by name, email, or phone number, then send a friend request.
+- Send Friend Request: Search for users by phone number, then send a friend request.
 - Accept Friend Request: View pending requests in the Friends tab and accept or decline.
 - View Friend List: Access the Friends tab to see a list of current friends.
 - View Friend’s Profile: Click on a friend’s name or picture to view their profile, including their food preferences and recent posts.

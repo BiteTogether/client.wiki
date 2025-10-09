@@ -117,6 +117,7 @@ They allow users to **log in, discover and share food experiences with friends, 
 - Accept Friend Request: View pending requests in the Friends tab and accept or decline.
 - View Friend List: Access the Friends tab to see a list of current friends.
 - View Friend’s Profile: Click on a friend’s name or picture to view their profile, including their food preferences and recent posts.
+<img width="751" height="722" alt="UserFlow_Mobile drawio (2)" src="https://github.com/user-attachments/assets/90c9a6a2-80ce-4d9d-9e80-b7e6178ec9d9" />
 
 **Goal:** Create an engaging and trusted social space where users share food experiences within their friend circle.
 

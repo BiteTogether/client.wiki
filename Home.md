@@ -140,4 +140,6 @@ They allow users to **log in, discover and share food experiences with friends, 
 4. Once the group agrees on a restaurant, users can schedule a time and location directly in chat.  
 5. Notifications are sent to all group members for confirmation.
 
+<img width="1010" height="693" alt="chat-module" src="https://github.com/user-attachments/assets/0cd9ed50-58f1-4d30-847c-bf91668b894e" />
+
 **Goal:** Enable seamless communication and collaborative meal planning through integrated messaging and shared restaurant interactions.

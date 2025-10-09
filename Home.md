@@ -128,10 +128,9 @@ They allow users to **log in, discover and share food experiences with friends, 
 3. User can **like**, **comment**, or **share** a post.  
 4. New posts from friends automatically update in the feed in real time.
 
-**Goal:** Create an engaging and trusted social space where users share food experiences within their friend circle.
-
 <img width="1576" height="1032" alt="image" src="https://github.com/user-attachments/assets/99d799d4-6655-4d1e-91cb-1e4b80532ebb" />
 
+**Goal:** Create an engaging and trusted social space where users share food experiences within their friend circle.
 
 ### User Flow 3 – Chat & Group Planning (Chat Module)
 

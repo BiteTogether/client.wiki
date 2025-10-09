@@ -144,10 +144,3 @@ They allow users to **log in, discover and share food experiences with friends, 
 
 
 ---
-
-### Optional Diagrams (for Wiki Upload)
-- **Business Model Canvas Diagram**
-- **Impact–Effort Matrix**
-
-These can be added as images using Markdown syntax once created:  
-`![Diagram Title](image-link.png)`

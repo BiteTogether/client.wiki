@@ -122,7 +122,6 @@ They allow users to **log in, discover and share food experiences with friends, 
 **Goal:** Create an engaging and trusted social space where users share food experiences within their friend circle.
 
 ### User Flow 2 – Feed Interaction (Feed Module)
-<img width="1576" height="1032" alt="image" src="https://github.com/user-attachments/assets/8bade458-c409-4922-8e8c-a9f53115445f" />
 
 1. User logs in and lands on the **Feed** screen.  
 2. Feed displays food posts shared by friends (photos, captions, tagged restaurants).  
@@ -130,6 +129,9 @@ They allow users to **log in, discover and share food experiences with friends, 
 4. New posts from friends automatically update in the feed in real time.
 
 **Goal:** Create an engaging and trusted social space where users share food experiences within their friend circle.
+
+<img width="1576" height="1032" alt="image" src="https://github.com/user-attachments/assets/99d799d4-6655-4d1e-91cb-1e4b80532ebb" />
+
 
 ### User Flow 3 – Chat & Group Planning (Chat Module)
 

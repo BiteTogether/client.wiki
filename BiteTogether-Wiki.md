@@ -130,8 +130,6 @@ They allow users to **log in, discover and share food experiences with friends, 
 
 **Goal:** Create an engaging and trusted social space where users share food experiences within their friend circle.
 
----
-
 ### User Flow 3 – Chat & Group Planning (Chat Module)
 
 1. User opens the **Messages** tab to view one-on-one and group chats.  
@@ -141,6 +139,3 @@ They allow users to **log in, discover and share food experiences with friends, 
 5. Notifications are sent to all group members for confirmation.
 
 **Goal:** Enable seamless communication and collaborative meal planning through integrated messaging and shared restaurant interactions.
-
-
----
